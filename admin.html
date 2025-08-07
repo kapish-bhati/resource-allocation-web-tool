@@ -1,0 +1,24 @@
+<!-- admin.html -->
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Add a Resource</h2>
+  <input type="text" id="resourceName" placeholder="Resource Name">
+  <select id="resourceType">
+    <option value="Room">Meeting Room</option>
+    <option value="Projector">Projector</option>
+  </select>
+  <button onclick="addResource()">Add Resource</button>
+  <h3>Current Resources</h3>
+  <div id="resource-list"></div>
+
+  <script src="script.js"></script>
+  <script>
+    loadResources('admin');
+  </script>
+</body>
+</html>
